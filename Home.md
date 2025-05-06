@@ -7,7 +7,7 @@ Este **Issue** centraliza todas as consultas SQL utilizadas no projeto. Cada con
 
 ### Descrição da Query
 Esta consulta filtra as promoções ativas com base nas datas de início e fim fornecidas.
-
+Você pode visualizar a linha exata de execução da consulta diretamente no repositório GitHub [aqui](https://github.com/Comal-Developers1/Api_Preco/blame/eaf41fe514ea02005ce8bc393f13bcdc01089f5a/src/services/data.service.ts#L6).
 ### Código SQL
 ```sql
 SELECT PR.codprecoprom,
